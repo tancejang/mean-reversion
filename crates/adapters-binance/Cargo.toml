@@ -1,0 +1,22 @@
+[package]
+name = "adapters-binance"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+async-trait.workspace = true
+chrono.workspace = true
+domain = { path = "../domain" }
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+hmac.workspace = true
+sha2.workspace = true
+hex.workspace = true
+urlencoding.workspace = true
+futures.workspace = true
+tokio-tungstenite.workspace = true

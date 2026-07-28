@@ -1,0 +1,11 @@
+/target
+**/target
+/data/
+.env
+.env.local
+*.log
+*.db
+*.sqlite
+.DS_Store
+.idea
+.vscode
